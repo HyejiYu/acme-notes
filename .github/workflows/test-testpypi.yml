@@ -44,7 +44,7 @@ jobs:
             echo 'build-backend = "setuptools.build_meta"'
             echo ''
             echo '[project]'
-            echo "name = acme-notes"
+            echo 'name = "acme-notes"'
             echo "version = \"${VER}\""
             echo 'description = "TestPyPI trusted publishing connectivity test"'
             echo 'requires-python = ">=3.8"'
